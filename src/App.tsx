@@ -8,7 +8,8 @@ import { useRef } from 'react';
 import { ReactLenis } from 'lenis/react';
 import OrbitImages from './components/OrbitImages';
 
-import videoUrl from '../video_675307_1777561818.mp4';
+// Path for the video asset in the public folder
+const videoUrl = "video_675307_1777561818.mp4";
 
 const orbitImagesData = [
   "https://res.cloudinary.com/daklr2whx/image/upload/v1776966860/202604232047_gxyqne.jpg",
